@@ -9,6 +9,7 @@ import lombok.Data;
 @Table(name = "pessoa")
 @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
 @DiscriminatorColumn(name = "tipo_pessoa") // Cria uma coluna extra pra saber se é PF ou PJ
+@DiscriminatorValue("PF")
 public class PessoaEntity {
 
 
